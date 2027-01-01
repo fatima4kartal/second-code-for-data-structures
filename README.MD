@@ -40,6 +40,7 @@ Exit	پایان اجرای دستورات و چاپ کتاب‌ها
 در سطرهای بعدی در هر سطر نام یک کتاب از کتاب‌های موجود در کتابخانه چاپ شود. ترتیب چاپ کتاب‌ها از چپ به راست می‌باشد.
 مثال
 ورودی نمونه:
+```
 3
 Mathematics
 General Physics 2
@@ -50,20 +51,16 @@ Kelile va Demne
 AddRight
 Boostane Hafez
 Exit
-
+```
 
 خروجی نمونه:
-
+```
 4
-
 Kelile va Demne
-
 General Physics 2
-
 Advanced Programming
-
 Boostane Hafez
-
+```
 How to run the code: 
 
 g++ linkedlist.cpp -o linkedlist
