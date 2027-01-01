@@ -53,10 +53,15 @@ Exit
 
 
 خروجی نمونه:
+
 4
+
 Kelile va Demne
+
 General Physics 2
+
 Advanced Programming
+
 Boostane Hafez
 
 How to run the code: 
