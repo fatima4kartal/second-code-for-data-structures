@@ -58,3 +58,8 @@ Kelile va Demne
 General Physics 2
 Advanced Programming
 Boostane Hafez
+
+How to run the code: 
+
+g++ linkedlist.cpp -o linkedlist
+./linkedlist
