@@ -62,4 +62,9 @@ Boostane Hafez
 How to run the code: 
 
 g++ linkedlist.cpp -o linkedlist
-./linkedlist
+
+In linux: ./linkedlist
+
+In Windows: linkedlist.exe
+
+
