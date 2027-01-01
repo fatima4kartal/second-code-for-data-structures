@@ -62,11 +62,29 @@ Advanced Programming
 Boostane Hafez
 ```
 How to run the code: 
-
+```
 g++ linkedlist.cpp -o linkedlist
 
 In linux: ./linkedlist
 
 In Windows: linkedlist.exe
 
+Input:
+3
+Mathematics
+General Physics 2
+Advanced Programming
+DeleteLeft
+AddLeft
+Kelile va Demne
+AddRight
+Boostane Hafez
+Exit
 
+Output:
+4
+Kelile va Demne
+General Physics 2
+Advanced Programming
+Boostane Hafez
+```
